@@ -1,0 +1,1 @@
+Gambar papan dan skematik
