@@ -1,7 +1,8 @@
 # Simulasi Motor Listrik dengan Dua Arduino Nano
+
 **Dibuat oleh:** Mohamad Zulfa Zakariya
 
-Simulasi panel motor listrik berbasis dua Arduino Nano dengan komunikasi I2C: speedometer LED, indikator baterai, mode isi daya, lampu sein, dan klakson. **Master** membaca semua input, **slave** menjalankan tampilan dan keluaran.
+Simulasi panel motor listrik berbasis dua Arduino Nano dengan komunikasi I2C: speedometer LED, indikator baterai, mode isi daya, lampu rem, lampu sein, dan klakson. **Master** membaca semua input, **slave** menjalankan tampilan dan keluaran.
 
 ![Papan simulasi motor listrik](docs/papan.png)
 
@@ -11,11 +12,11 @@ Simulasi panel motor listrik berbasis dua Arduino Nano dengan komunikasi I2C: sp
 |---|---|
 | Kontak dinyalakan | LCD menampilkan `ENGINE ON`, lalu kecepatan dan persentase baterai |
 | Gas diputar | Kecepatan naik 0–250 km/j dan LED speedometer menyala bertahap |
-| Kecepatan 0 | Lampu siap jalan (D3) menyala |
+| Kecepatan 0 | Lampu rem (D3) menyala |
 | Tombol sein ditahan | Lampu sein kiri atau kanan berkedip |
 | Tombol klakson ditahan | Buzzer berbunyi putus-putus |
 | Mode isi daya | Kecepatan menjadi 0, semua LED dan klakson mati, baterai naik 8% per detik |
-| Baterai habis | Motor berhenti; sein dan klakson ikut mati sampai baterai diisi |
+| Baterai habis | Motor berhenti; lampu rem, sein, dan klakson ikut mati sampai baterai diisi |
 | Kontak dimatikan | LCD menampilkan `ENGINE OFF`, lampu LCD padam setelah 2 detik |
 
 ### Kecepatan dan baterai
@@ -62,7 +63,7 @@ Semua sakelar dan tombol aktif HIGH. Label potensiometer di gambar papan tertuli
 | Komponen | Pin | Fungsi |
 |---|---|---|
 | LED 1–5 | D9, D8, D7, D6, D5 | Speedometer |
-| LED 6 | D3 | Siap jalan |
+| LED 6 | D3 | Lampu rem |
 | LED 7 | D4 | Sein kiri |
 | LED 8 | D2 | Sein kanan |
 | Buzzer | D10 | Klakson |
@@ -109,6 +110,6 @@ slave/slave.ino     Program panel motor
 docs/               Gambar papan dan skematik
 ```
 
-## Latar belakang
+## Tentang proyek
 
-Dikembangkan dari materi Embedded System Programming, LKS Electronics Kabupaten Tulungagung 2026.
+Soal, skematik, dan program ini saya buat untuk LKS Kabupaten Tulungagung 2026, bidang lomba Electronics.
