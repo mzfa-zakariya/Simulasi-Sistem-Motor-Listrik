@@ -112,4 +112,4 @@ docs/               Gambar papan dan skematik
 
 ## Tentang proyek
 
-Soal, skematik, dan program ini saya buat untuk LKS Kabupaten Tulungagung 2026, bidang lomba Electronics.
+Schematic, dan Source Code Simulasi Motor Listrik.
